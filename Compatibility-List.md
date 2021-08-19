@@ -9,12 +9,15 @@
 
 # Mods with visual issues
 
+Mods that render player accessories usually do it by rendering a `ModelBiped` subclass. In most cases when SmartMoving is present, the model is always rendered as facing south regardless of player rotation.
+
 | Compatibility | Name | Notes
 | --- | --- | --- |
 | 🔨 | Thaumcraft |  |
 | ✨ | Ears |  Causes a crash if RenderPlayerAPIEnhancer is present |
-| ❌ | Aether Legacy | |
+| ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
+| ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
 
 # Mods with gameplay issues
 
