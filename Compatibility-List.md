@@ -20,6 +20,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
 | ❌ | Tinkers' Construct | RenderPlayerAPIEnhancer with [1] fixes all the accessories other than the wing, but screws up the player textures |
 | ❌ | Backpack (by Eydamos) | RenderPlayerAPIEnhancer with [1] doesn't fix it and just adds additional artifacts to the player model |
+| ❌ | Skinport | Special animations (e.g. crawling) don't work, the player is shown as standing instead |
 
 [1] Add `(?i).*model.*(?<!modelplayer)` to `render_player_api_enhancer_classnamepatterns.txt`
 
