@@ -9,7 +9,7 @@
 
 # Mods with visual issues
 
-Mods that render player accessories usually do it by rendering a `ModelBiped` subclass. This causes issues with SmartMoving. The typical one is the accessory model always being rendered as facing south regardless of player rotation.
+Mods that render player accessories usually do it by rendering a `ModelBiped` subclass. This causes issues with SmartMoving. Most typically, the accessory model always being rendered as facing south regardless of player rotation.
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
