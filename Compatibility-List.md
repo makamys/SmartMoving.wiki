@@ -15,6 +15,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | --- | --- | --- |
 | 🔨 | Thaumcraft |  |
 | ✨ | Ears |  Causes a crash if RenderPlayerAPIEnhancer is present |
+| ✨ | Satchels |  |
 | ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
