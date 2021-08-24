@@ -1,3 +1,5 @@
+> Note: this page is a collection of reports from various people.
+
 ### Legend
 
 | Symbol | Meaning |
