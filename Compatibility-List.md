@@ -16,7 +16,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | Compatibility | Name | Notes
 | --- | --- | --- |
 | 🔨 | Thaumcraft |  |
-| ✨(,1.2.2) ❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPIEnhancer is present. 1.2.2 worked correctly with this fork, but 1.2.3 has an extra pair of arms visible |
+| ✨(,1.2.2) ❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. 1.2.2 worked correctly with this fork, but 1.2.3 has an extra pair of arms visible |
 | ✨ | Satchels |  |
 | ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
