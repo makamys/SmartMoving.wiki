@@ -1,0 +1,5 @@
+Here are the 3 ways I found to make mods that render accessories compatible with Smart Moving:
+
+1. Use [RenderPlayerAPI](web.archive.org/web/20150331223001/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1283669-render-player-api). This is the "official" method, but seems like a pain since now you have to jug this dependency around. You'd have to provide two implementations for every model to make your mod work with and without RenderPlayerAPI installed.
+2. Avoid creating `ModelBiped`s, and add child models to the player model's existing `ModelRenderer`s instead. This has the advantage that it will automatically work both with the vanilla renderer and with Smart Moving, but you need to use this Smart Moving fork for it to work, as the original Smart Moving doesn't preserve modifications to the player model.
+3. Use [RenderPlayerAPIEnhancer](http://www.mediafire.com/?8lu6o45v2n3vy3n) and pray for the best. RenderPlayerAPIEnhancer is a coremod Smart Moving's dev made that hacks Smart Moving compat into other mods. It's very hacky, but I can confirm it fixes Thaumcraft's armor models at least.
