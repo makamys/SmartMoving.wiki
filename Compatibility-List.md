@@ -4,6 +4,7 @@
 
 | Symbol | Meaning |
 | --- | --- |
+| ✔️ | Compatible with no special workarounds needed |
 | 🔨 | Compatible if using [RenderPlayerAPIEnhancer](http://web.archive.org/web/20150331223001/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1283669-render-player-api) (but not otherwise) |
 | ✨ | Compatible if using this fork of SmartMoving (but not otherwise) |
 | ❌ | Not compatible, no known workaround yet |
@@ -17,7 +18,6 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | --- | --- | --- |
 | 🔨 | Thaumcraft |  |
 | ✨(,1.2.2) ❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. 1.2.2 worked correctly with this fork, but 1.2.3 has an extra pair of arms visible |
-| ✨ | Satchels |  |
 | ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
@@ -35,6 +35,12 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down |
 | ❌ | Backlytra |  |
 | ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP` |
+
+# Mods that work correctly
+
+| Compatibility | Name | Notes
+| --- | --- | --- |
+| ✔️ | Satchels | Compatible since [1f631ac](https://github.com/makamys/Satchels/commit/1f631ac4c17c0effc112c6dc38ffde16fb30c503) |
 
 # Additional info required
 
