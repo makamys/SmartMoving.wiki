@@ -40,7 +40,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
-| ✔️ | Satchels | Compatible since [1.0.2](https://github.com/makamys/Satchels/commit/1f631ac4c17c0effc112c6dc38ffde16fb30c503) |
+| ✔️ | [Satchels](https://github.com/makamys/Satchels) | Compatible since 1.0.2 |
 
 # Additional info required
 
