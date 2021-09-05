@@ -5,7 +5,7 @@ Avoid creating `ModelBiped`s, and modify the existing `ModelRenderer`s in-place 
 
 This method has the advantage that it will automatically work both with the vanilla renderer and with Smart Moving.
 
-> For this method to work, RenderPlayerAPI may need to be installed, as it makes the assignment of the subclass instances happen as early as possible (in `RenderPlayer`'s constructor). With only SmartMoving, this happens later (in SmartMoving's init event handler), which may result in changes that have been made to the player model earlier being discarded.
+> For this method to work, RenderPlayerAPI may need to be installed, as it makes the assignment of the subclass instances happen as early as possible (in `RenderPlayer`'s constructor). With only SmartMoving, this happens later (in SmartMoving's init event handler), which results in changes that have been made to the player model earlier being discarded, unless this fork is used.
 
 ## Method 2
 Use [RenderPlayerAPI](https://web.archive.org/web/20150331223001/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1283669-render-player-api). This is the "official" method, but it's more involved since now you have to figure out how to use this API and lug it around as a dependency. You'd have to provide two implementations for every model to make your mod work with and without RenderPlayerAPI installed. I only recommend this method if the 1st one isn't sufficient.
