@@ -36,6 +36,13 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | Backlytra |  |
 | ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP` |
 
+# Mods with performance issues
+
+| Compatibility | Name | Notes
+| --- | --- | --- |
+| ❌ | OptiFine with shaders | Huge performance drop with SmartRender |
+| ❌ | Realistic First Person Render | Huge performance drop with SmartRender |
+
 # Mods that work correctly
 
 | Compatibility | Name | Notes
