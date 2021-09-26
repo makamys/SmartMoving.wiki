@@ -39,8 +39,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
-| ❌ | OptiFine with shaders | Huge performance drop with SmartRender |
-| ❌ | Realistic First Person Render | Huge performance drop with SmartRender |
+| ❌ | Aether II | Huge performance drop in third person view. If Realistic First Person Render or OptiFine with shaders is present, the issue happens even in first person, most likely due to these mods making the player model rendered even in that case. |
 
 # Mods that work correctly
 
