@@ -24,6 +24,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | Tinkers' Construct | RenderPlayerAPIEnhancer with [1] fixes all the accessories other than the wing, but screws up the player textures |
 | ❌ | Backpack (by Eydamos) | RenderPlayerAPIEnhancer with [1] doesn't fix it and just adds additional artifacts to the player model |
 | ❌ | Botania | Smart moving has a very glaring issue with Botania's armor being completely static and janky on a moving model (to the point where I have to use Armorer's Workshop to disable its rendering since it's so horribly janky, even with the enhanced render api) |
+| ❌ | Replay Mod | Smart Moving animations are not captured in the replay. Probably caused by animation packets not getting echoed from the integrated server to the client? |
 
 [1] Add `(?i).*model.*(?<!modelplayer)` to `render_player_api_enhancer_classnamepatterns.txt`
 
