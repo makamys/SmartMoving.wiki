@@ -5,7 +5,7 @@
 | Symbol | Meaning |
 | --- | --- |
 | ✔️ | Compatible with no special workarounds needed |
-| 🔨 | Compatible if using [RenderPlayerAPIEnhancer](http://web.archive.org/web/20150331223001/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1283669-render-player-api) (but not otherwise) |
+| 🔨 | Compatible if using [RenderPlayerAPIEnhancer](http://web.archive.org/web/20180927134942/https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1283669-render-player-api) (but not otherwise) |
 | ✨ | Compatible if using this fork of SmartMoving (but not otherwise) |
 | ❌ | Not compatible, no known workaround yet |
 | ❔ | Unknown |
