@@ -7,6 +7,7 @@
 | ✔️ | Compatible with no special workarounds needed |
 | 🔨 | Compatible if using [RenderPlayerAPIEnhancer](http://web.archive.org/web/20180927134942/https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1283669-render-player-api) (but not otherwise) |
 | ✨ | Compatible if using this fork of SmartMoving (but not otherwise) |
+| 🔧 | Compatible with other workaround (but not otherwise) |
 | ❌ | Not compatible, no known workaround yet |
 | ❔ | Unknown |
 
@@ -40,7 +41,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
-| ❌ | Aether II | Huge performance drop in third person view. If Realistic First Person Render or OptiFine with shaders is present, the issue happens even in first person, most likely due to these mods making the player model rendered even in that case. |
+| 🔧 | Aether II | Huge performance drop in third person view, or in third person view if Realistic First Person Render or OptiFine with shaders is present. Fixed by [BugTorch](https://github.com/jss2a98aj/BugTorch). |
 
 # Mods that work correctly
 
