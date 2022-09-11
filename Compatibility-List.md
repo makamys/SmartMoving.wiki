@@ -17,15 +17,16 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
-| 🔨 | Thaumcraft | Thaumostatic Harness is still broken |
+| 🔨 | Thaumcraft | Thaumostatic Harness is still broken ([issue](https://github.com/makamys/SmartMoving/issues/1)) |
 | ✨(,1.2.2) ❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. 1.2.2 worked correctly with this fork, but 1.2.3 has an extra pair of arms visible |
 | ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
 | ❌ | Tinkers' Construct | RenderPlayerAPIEnhancer with [1] fixes all the accessories other than the wing, but screws up the player textures |
 | ❌ | Backpack (by Eydamos) | RenderPlayerAPIEnhancer with [1] doesn't fix it and just adds additional artifacts to the player model |
-| ❌ | Botania | Smart moving has a very glaring issue with Botania's armor being completely static and janky on a moving model (to the point where I have to use Armorer's Workshop to disable its rendering since it's so horribly janky, even with the enhanced render api) |
+| ❌ | Botania | Smart moving has a very glaring issue with Botania's armor being completely static and janky on a moving model (to the point where I have to use Armorer's Workshop to disable its rendering since it's so horribly janky, even with the enhanced render api) [(issue)](https://github.com/makamys/RenderPlayerAPIEnhancer/issues/1) |
 | ❌ | Replay Mod | Smart Moving animations are not captured in the replay. Probably caused by animation packets not getting echoed from the integrated server to the client? |
+| ❌ | Mekanism | Equipment doesn't render [(issue)](https://github.com/makamys/RenderPlayerAPIEnhancer/issues/1) |
 
 [1] Add `(?i).*model.*(?<!modelplayer)` to `render_player_api_enhancer_classnamepatterns.txt`
 
