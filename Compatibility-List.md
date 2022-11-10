@@ -11,7 +11,22 @@
 | ❌ | Not compatible, no known workaround yet |
 | ❔ | Unknown |
 
-# Mods with visual issues
+## Mods with gameplay issues
+
+| Compatibility | Name | Notes
+| --- | --- | --- |
+| ❌ | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down |
+| ❌ | Backlytra |  |
+| ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP`. Happens because PlayerAPI completely overwrites `EntityPlayerSP#onLivingUpdate` with a call to `ClientPlayerAPI#onLivingUpdate`. Fixing this would require forking PlayerAPI to use less aggressive patching. |
+| ❌ | Et Futurum Requiem | Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) |
+
+## Mods with performance issues
+
+| Compatibility | Name | Notes
+| --- | --- | --- |
+| 🔧 | Aether II | Huge performance drop in third person view, or in third person view if Realistic First Person Render or OptiFine with shaders is present. Fixed by [BugTorch](https://github.com/jss2a98aj/BugTorch). |
+
+## Mods with visual issues
 
 Mods that render player accessories usually do it by rendering a `ModelBiped` subclass. This causes issues with SmartMoving. Most typically, the accessory model always being rendered as facing south regardless of player rotation.
 
@@ -30,29 +45,14 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 
 [1] Add `(?i).*model.*(?<!modelplayer)` to `render_player_api_enhancer_classnamepatterns.txt`
 
-# Mods with gameplay issues
-
-| Compatibility | Name | Notes
-| --- | --- | --- |
-| ❌ | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down |
-| ❌ | Backlytra |  |
-| ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP`. Happens because PlayerAPI completely overwrites `EntityPlayerSP#onLivingUpdate` with a call to `ClientPlayerAPI#onLivingUpdate`. Fixing this would require forking PlayerAPI to use less aggressive patching. |
-| ❌ | Et Futurum Requiem | Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) |
-
-# Mods with performance issues
-
-| Compatibility | Name | Notes
-| --- | --- | --- |
-| 🔧 | Aether II | Huge performance drop in third person view, or in third person view if Realistic First Person Render or OptiFine with shaders is present. Fixed by [BugTorch](https://github.com/jss2a98aj/BugTorch). |
-
-# Mods that work correctly
+## Mods that work correctly
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
 | ✔️ | [Satchels](https://github.com/makamys/Satchels) | Compatible since 1.0.2 |
 | ✔️ | [Skinport](https://www.curseforge.com/minecraft/mc-mods/skinport) | Needs RenderPlayerAPI, otherwise special animations (e.g. crawling) don't render correctly |
 
-# Additional info required
+## Additional info required
 
 | Compatibility | Name | Notes
 | --- | --- | --- |
