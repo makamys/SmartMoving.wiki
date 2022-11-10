@@ -37,6 +37,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down |
 | ❌ | Backlytra |  |
 | ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP`. Happens because PlayerAPI completely overwrites `EntityPlayerSP#onLivingUpdate` with a call to `ClientPlayerAPI#onLivingUpdate`. Fixing this would require forking PlayerAPI to use less aggressive patching. |
+| ❌ | Et Futurum Requiem | Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) |
 
 # Mods with performance issues
 
