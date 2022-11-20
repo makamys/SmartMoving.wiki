@@ -6,7 +6,7 @@
 | --- | --- |
 | ✔️ | Compatible with no special workarounds needed |
 | 🔨 | Compatible if using [RenderPlayerAPIEnhancer](http://web.archive.org/web/20180927134942/https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1283669-render-player-api) (but not otherwise) |
-| ✨ | Compatible if using this fork of SmartMoving (but not otherwise) |
+| ✨ | Compatible if using this fork of SmartMoving, up to [4dd7112](https://github.com/makamys/SmartMoving/commit/4dd711288a6a2de82cbae1f69f9f411fed36e698) (but not otherwise) |
 | 🔧 | Compatible with other workaround (but not otherwise) |
 | ❌ | Not compatible, no known workaround yet |
 | ❔ | Unknown |
