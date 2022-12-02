@@ -18,7 +18,11 @@
 | ❌ | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down |
 | ❌ | Backlytra |  |
 | ❌ | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP`. Happens because PlayerAPI completely overwrites `EntityPlayerSP#onLivingUpdate` with a call to `ClientPlayerAPI#onLivingUpdate`. Fixing this would require forking PlayerAPI to use less aggressive patching. |
-| ❌ | Et Futurum Requiem | Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) |
+| ❌ | Betweenlands |  |
+| ❌ | DQRmod | Can't super jump. |
+| ❌ | Et Futurum Requiem | <p>Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) <p>Elytra is incompatible with PlayerAPI. |
+| ❌ | OpenBlocks | Glider moves more slowly than usual. |
+| ❌ | Simple Flight |  |
 
 ## Mods with performance issues
 
@@ -33,7 +37,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | Compatibility | Name | Notes
 | --- | --- | --- |
 | 🔨 | Thaumcraft | Thaumostatic Harness is still broken ([issue](https://github.com/makamys/SmartMoving/issues/1)) |
-| ✨(,1.2.2)<br>❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. 1.2.2 worked correctly with this fork, but 1.2.3 has an extra pair of arms visible |
+| ✨(,1.2.2)<br>❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. With version [4dd7112](https://github.com/makamys/SmartMoving/commit/4dd711288a6a2de82cbae1f69f9f411fed36e698) of this fork, 1.2.2 worked correctly, but 1.2.3 has an extra pair of arms visible |
 | ❌ | Aether Legacy | Strangely, the ModelBiped it uses follows the player rotation with a small delay. Changing it to use ModelPlayer instances instead doesn't fix it |
 | ❌ | Aether II | |
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
