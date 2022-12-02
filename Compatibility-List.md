@@ -1,4 +1,4 @@
-> Note: this page is a collection of reports from various people.
+> Note: this page is a collection of reports from various people and may not be fully accurate.
 
 ### Legend
 
