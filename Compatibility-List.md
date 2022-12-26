@@ -8,7 +8,7 @@
 | 🌝 | Fully compatible with the right workarounds. |
 | 🌖 | Mostly compatible with the right workarounds. |
 | 🌗 | Fairly compatible with the right workarounds. |
-| 🌘 | Barely compatible with the right workarounds (at least it doesn't crash). |
+| 🌘 | Barely compatible with the right workarounds. |
 | ❌ | Not compatible, no known workaround yet. More information may be needed. |
 | ❔ | Unknown |
 
