@@ -22,7 +22,7 @@
 | ❌ | DQRmod | Can't super jump. |
 | 🌝 | Et Futurum Requiem | <p>Crash on startup. Fixed by disabling skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) <p>Elytra is incompatible with PlayerAPI. Fixed by using this fork of Smart Moving + PlayerAPI. |
 | 🌖 | OpenBlocks | Glider moves more slowly than usual. |
-| 🌖 | Ships Mod (by Cuchaz) | The player doesn't collide with ships. Fixed by using this fork of SmartMoving and [Telomerase's fork of Ships](https://github.com/TeloDev/Cuchaz-Ships). |
+| 🌖 | Ships Mod (by Cuchaz) | The player doesn't collide with ships. Mostly fixed by using this fork of SmartMoving and [Telomerase's fork of Ships](https://github.com/TeloDev/Cuchaz-Ships), but Smart Moving's features are unavailable while on a ship. |
 | ✔️ | Simple Flight | Mid-air jumping doesn't work. Fixed by using this fork of Smart Moving. |
 | 🌖 | StarMiner | SmartMoving ignores the player rotation and makes you fall sideways or upside down. Mostly fixed by using this fork of Smart Moving, but Smart Moving's features are unavailable while not in normal gravity. |
 
