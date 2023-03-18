@@ -44,6 +44,7 @@ Mods that render player accessories usually do it by rendering a `ModelBiped` su
 | ❌ | BetterStorage | Backpacks are broken. RenderPlayerAPIEnhancer fixes them, but screws up the player textures |
 | ❌ | Botania | Smart moving has a very glaring issue with Botania's armor being completely static and janky on a moving model (to the point where I have to use Armorer's Workshop to disable its rendering since it's so horribly janky, even with the enhanced render api) [(issue)](https://github.com/makamys/RenderPlayerAPIEnhancer/issues/1) |
 | 🌝(,1.2.2)<br>❌(1.2.3+) | Ears | Causes a crash if RenderPlayerAPI is present. With version [4dd7112](https://github.com/makamys/SmartMoving/commit/4dd711288a6a2de82cbae1f69f9f411fed36e698) of this fork, 1.2.2 worked correctly, but 1.2.3 has an extra pair of arms visible |
+| ❌ | LLibrary | Player hand is rendered lower than normal in first person mode with RenderPlayerAPI |
 | ❌ | Mekanism | Equipment doesn't render [(issue)](https://github.com/makamys/RenderPlayerAPIEnhancer/issues/1) |
 | ❌ | Replay Mod | Smart Moving animations are not captured in the replay. Probably caused by animation packets not getting echoed from the integrated server to the client? |
 | 🌖 | Thaumcraft | RenderPlayerAPIEnhancer fixes most of it, but Thaumostatic Harness is still broken ([issue](https://github.com/makamys/SmartMoving/issues/1)) |
