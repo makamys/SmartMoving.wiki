@@ -20,7 +20,7 @@
 | 🌘 | BetterSprinting | Crash on startup: `Better Sprinting failed modifying EntityPlayerSP`. The crash is fixed by using this fork of PlayerAPI, but sprinting doesn't work. Some features do work though, like the sneak toggle. |
 | ❌ | Betweenlands |  |
 | ❌ | DQRmod | Can't super jump. |
-| ✔️ | Et Futurum Requiem | <p>Crash on startup if skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) is enabled (off by default as of 2.5.0). <p>Elytra is incompatible with PlayerAPI. Fixed by using this fork of Smart Moving + PlayerAPI. |
+| ✔️ | Et Futurum Requiem | <p>Crash on startup if skin backport (`enablePlayerSkinOverlay` in `functions.cfg`) is enabled (off by default as of 2.5.0). <p>Elytra is incompatible with PlayerAPI. Fixed by using this fork of Smart Moving. |
 | 🌖 | OpenBlocks | Glider moves more slowly than usual. |
 | 🌖 | Ships Mod (by Cuchaz) | The player doesn't collide with ships. Mostly fixed by using this fork of SmartMoving and [Telomerase's fork of Ships](https://github.com/TeloDev/Cuchaz-Ships), but Smart Moving's features are unavailable while on a ship. |
 | ✔️ | Simple Flight | Mid-air jumping doesn't work. Fixed by using this fork of Smart Moving. |
